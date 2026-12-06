@@ -22,7 +22,7 @@ divStyleCheckbox.addEventListener("change", function () {
 });
 
 for (let i = 0; i < textFields.length; i++) {
-  textFields[i].addEventListener("input", handleTextFieldChange);
+  textFields[i].addEventListener("change", handleTextFieldChange);
 }
 
 updateButton.addEventListener("click", function () {
