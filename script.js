@@ -27,4 +27,5 @@ for (let i = 0; i < textFields.length; i++) {
 
 updateButton.addEventListener("click", function () {
   outputDiv.remove();
+  console.log("Div removed");
 });
